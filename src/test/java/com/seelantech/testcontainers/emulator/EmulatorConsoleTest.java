@@ -32,7 +32,7 @@ import static org.junit.jupiter.api.Assumptions.assumeTrue;
 class EmulatorConsoleTest {
 
     private static final DockerImageName CONSOLE_IMAGE = DockerImageName.parse(
-        "ghcr.io/seelan-tech/emulator-console:0.5.0-rc.1"
+        "ghcr.io/seelan-tech/emulator-console:0.5.0"
     );
 
     private static final ObjectMapper JSON = new ObjectMapper();
