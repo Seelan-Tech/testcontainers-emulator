@@ -19,7 +19,7 @@ tasks.named('compileJava') {
 
 dependencies {
     api 'org.testcontainers:testcontainers:2.0.5'
-    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.12'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.13'
 
     testImplementation platform('org.junit:junit-bom:5.14.5')
     testImplementation 'org.junit.jupiter:junit-jupiter'
