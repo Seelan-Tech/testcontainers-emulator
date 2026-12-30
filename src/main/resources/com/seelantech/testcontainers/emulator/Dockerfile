@@ -1,5 +1,5 @@
 # AWS publishes no container image, so this builds one from AWS's signed RPM at a pinned version.
-ARG EMULATOR_VERSION=1.0.1046
+ARG EMULATOR_VERSION=1.0.1421
 
 # Download the RPM and check AWS's detached GPG signature against the published key fingerprint.
 FROM public.ecr.aws/amazonlinux/amazonlinux:2023 AS verify

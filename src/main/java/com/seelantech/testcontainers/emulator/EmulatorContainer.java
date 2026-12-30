@@ -49,7 +49,7 @@ public class EmulatorContainer extends GenericContainer<EmulatorContainer> {
     /**
      * Emulator version installed by the no-argument constructor.
      */
-    public static final String DEFAULT_VERSION = "1.0.1046";
+    public static final String DEFAULT_VERSION = "1.0.1421";
 
     private static final int PORT = 9297;
 
