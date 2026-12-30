@@ -31,7 +31,7 @@ dependencies {
     testImplementation 'software.amazon.awssdk:sts'
     testImplementation 'software.amazon.awssdk:apache5-client'
     testImplementation 'software.amazon.awssdk:url-connection-client'
-    testRuntimeOnly 'ch.qos.logback:logback-classic:1.6.8'
+    testRuntimeOnly 'ch.qos.logback:logback-classic:1.6.10'
 }
 
 tasks.named('test') {
