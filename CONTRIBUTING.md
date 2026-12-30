@@ -56,6 +56,8 @@ Update `DEFAULT_VERSION` and `ARG EMULATOR_VERSION` in
 
 For maintainers.
 
+Before releasing, move the `[Unreleased]` entries in [CHANGELOG.md](CHANGELOG.md) under a new `[<version>] - <date>` heading, and add its link at the bottom. Add a line to `[Unreleased]` for any change users would notice.
+
 Publish a GitHub release tagged `v<version>`. After CI passes and the `maven-central` environment is approved, the
 workflow uploads the version and waits for the Central Portal to validate it. Check the deployment, then publish it in the
 [Central Portal](https://central.sonatype.com/publishing/deployments), or drop it. A released version cannot be changed
