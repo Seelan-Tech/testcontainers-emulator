@@ -42,7 +42,7 @@ You need Java 8 or later, and Docker.
 Gradle:
 
 ```groovy
-testImplementation 'com.seelantech:testcontainers-emulator:0.1.0'
+testImplementation 'com.seelantech:testcontainers-emulator:0.1.1'
 ```
 
 Maven:
@@ -51,7 +51,7 @@ Maven:
 <dependency>
     <groupId>com.seelantech</groupId>
     <artifactId>testcontainers-emulator</artifactId>
-    <version>0.1.0</version>
+    <version>0.1.1</version>
     <scope>test</scope>
 </dependency>
 ```
